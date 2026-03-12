@@ -1,0 +1,22 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% block title %}
+    <title>File1 html</title>
+    {% endblock %}
+    <link rel="stylesheet" href="{% static 'css/c1.css' %}">
+    <link rel="stylesheet" href="{% static 'css/c2.css' %}">
+</head>
+<body>
+    <center>
+        <h1>File to check that template inheritance works here or not</h1>
+
+        {% block body_block %}
+        <p>Good mornning every one today i am going to take you to the world of devils. This land will be sacred very soon soo no need to worry about your life because life is just the cycle the soul is the one which stays</p>
+        {% endblock %}
+    </center>
+</body>
+</html>
